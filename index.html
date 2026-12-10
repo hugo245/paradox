@@ -110,6 +110,8 @@ a:hover .Arrow{transform:translate(3px,-3px)}
 .Hero{padding-top:clamp(112px,15vh,160px)}
 .HeroMeta{display:flex;justify-content:space-between;align-items:baseline;gap:24px;font-size:var(--TSmall);color:var(--Muted)}
 .HeroMeta b{font-weight:500;color:var(--Text);margin-right:14px}
+.Verified{display:inline-flex;align-items:center;gap:6px;margin-left:16px;color:var(--Text)}
+.Verified svg{width:15px;height:15px;color:var(--Accent);flex-shrink:0}
 .Avail{display:inline-flex;align-items:center;gap:10px}
 .Avail i{width:6px;height:6px;border-radius:50%;background:#4ED18C}
 .Hero h1{margin-top:clamp(24px,3.4vw,44px);font-size:var(--THero);line-height:.93;letter-spacing:-.058em;margin-left:-.04em}
@@ -133,7 +135,7 @@ a:hover .Arrow{transform:translate(3px,-3px)}
 .WorkIntro h2{grid-column:1/8;font-size:var(--TDisplay);line-height:.95;letter-spacing:-.055em}
 .WorkIntro p{grid-column:9/13;color:var(--Muted)}
 .Project{padding-top:clamp(88px,9vw,136px)}
-.Project h3,.InkMain h3,.OssMain h3{font-size:var(--TDisplay);line-height:.95;letter-spacing:-.055em}
+.Project h3,.InkMain h3,.OssMain h3,.AsyncText h3{font-size:var(--TDisplay);line-height:.95;letter-spacing:-.055em}
 .Meta{display:grid;font-size:15px}
 .Meta div{display:grid;grid-template-columns:88px 1fr;gap:16px;padding:13px 0;border-top:1px solid var(--Line)}
 .Meta dt{color:var(--Faint)}
@@ -159,6 +161,19 @@ a:hover .Arrow{transform:translate(3px,-3px)}
 .VitSupport figure:first-child{grid-column:1/7}
 .VitSupport figure:last-child{grid-column:8/13;justify-self:start;width:100%;margin-top:clamp(40px,6vw,96px)}
 
+.Async,.Code{margin-top:clamp(88px,9vw,136px);padding-top:clamp(48px,5vw,72px);border-top:1px solid var(--Line)}
+.AsyncGrid{align-items:center}
+.AsyncText{grid-column:1/6;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.AsyncText .Button{margin-top:4px}
+.AsyncText .Meta{width:100%;margin-top:12px}
+.AsyncFigure{grid-column:7/13;max-width:720px;justify-self:end;width:100%}
+.CodeGrid{align-items:start}
+.CodeMain{grid-column:1/7;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.CodeName{display:flex;align-items:center;gap:clamp(16px,1.8vw,24px)}
+.CodeName img{width:clamp(56px,5vw,72px);height:auto;border-radius:16px;box-shadow:0 0 0 1px var(--Line)}
+.CodeName h3{font-size:var(--TDisplay);line-height:.95;letter-spacing:-.055em}
+.CodeMain .Button{margin-top:12px}
+.CodeSide{grid-column:8/13}
 .Ink{margin-top:clamp(88px,9vw,136px);padding-top:clamp(48px,5vw,72px);border-top:1px solid var(--Line)}
 .InkHead{align-items:end;margin-bottom:clamp(40px,4.4vw,64px)}
 .InkMain{grid-column:1/7;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
@@ -255,7 +270,9 @@ a:hover .Arrow{transform:translate(3px,-3px)}
 .HeroFigure figcaption{text-align:left}
 .WorkIntro h2,.WorkIntro p,.InvHead>div:first-child,.InvHead .Copy,.ExpHead h2,.ExpHead p,.OssMain,.Spec,.InkMain,.InkSide{grid-column:1/13}
 .WorkIntro p,.InvHead .Copy,.ExpHead p,.InkSide{margin-top:24px}
-.InkDemo,.InkSupport .Note{grid-column:1/13}
+.InkDemo,.InkSupport .Note,.AsyncText,.AsyncFigure,.CodeMain,.CodeSide{grid-column:1/13}
+.AsyncFigure{justify-self:start;margin-top:48px}
+.CodeSide{margin-top:40px}
 .InkSupport .Note{margin-top:28px}
 .Spec{margin-top:48px;max-width:560px}
 .MetaRow{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -279,6 +296,7 @@ a:hover .Arrow{transform:translate(3px,-3px)}
 .HeaderInner{grid-template-columns:1fr auto;height:64px}
 .HeroMeta{flex-direction:column;gap:4px}
 .HeroMeta p:first-child span{display:block}
+.HeroMeta p:first-child .Verified{display:inline-flex;margin:6px 0 0}
 .Hero h1{font-size:clamp(2.6rem,12.4vw,4.5rem)}
 .HeroText{flex-direction:column;align-items:flex-start}
 .MetaRow{grid-template-columns:1fr}
@@ -346,7 +364,7 @@ html{scroll-behavior:auto}
 <section class="Hero" aria-labelledby="HeroTitle">
 <div class="Wrap">
 <div class="HeroMeta Enter">
-<p><b>Paradox</b><span>Full-stack Roblox programmer and UI designer</span></p>
+<p><b>Paradox</b><span>Full-stack Roblox programmer and UI designer</span><span class="Verified"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M8 .8l1.9 1.4 2.3-.1.7 2.2 1.9 1.3-.7 2.2.7 2.2-1.9 1.3-.7 2.2-2.3-.1L8 15.2l-1.9-1.4-2.3.1-.7-2.2-1.9-1.3.7-2.2-.7-2.2 1.9-1.3.7-2.2 2.3.1z" fill="currentColor"/><path d="M5.2 8.2l1.9 1.9 3.8-3.9" fill="none" stroke="#0A0B0D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Verified on Roblox</span></p>
 <p class="Avail"><i aria-hidden="true"></i>Available for selected commissions</p>
 </div>
 <h1 id="HeroTitle"><span class="Mask"><span>Clean systems.</span></span><span class="Mask"><span class="Dim">Sharp interfaces.</span></span></h1>
@@ -367,7 +385,7 @@ html{scroll-behavior:auto}
 <div class="Wrap">
 <div class="Grid WorkIntro">
 <h2 id="WorkTitle" data-split>Selected work</h2>
-<p class="Up">Four projects for Roblox, each designed and programmed end to end. Footage is captured in Roblox Studio.</p>
+<p class="Up">Six projects for Roblox, each designed and programmed end to end. Footage is captured in Roblox Studio.</p>
 </div>
 
 <article class="Project" aria-labelledby="InventoryTitle">
@@ -455,13 +473,51 @@ html{scroll-behavior:auto}
 </div>
 </div>
 </article>
+
+<article class="Async" aria-labelledby="AsyncTitle">
+<div class="Grid AsyncGrid">
+<div class="AsyncText">
+<span class="Index Up">04</span>
+<h3 id="AsyncTitle" data-split>Async</h3>
+<p class="Lede Up">A Parallel Luau worker pool. <b>Give it a ModuleScript with a Run function and a list of inputs, and it spreads the work across Actors and gives you every result back in input order.</b></p>
+<a class="Button Up" href="https://create.roblox.com/store/asset/82755556464789" target="_blank" rel="noopener">Get it on the Creator Store<svg class="Arrow" aria-hidden="true"><use href="#ArrowIcon"/></svg></a>
+<dl class="Meta Up">
+<div><dt>Role</dt><dd>Programming</dd></div>
+<div><dt>Type</dt><dd>Parallel Luau worker pool</dd></div>
+<div><dt>Platform</dt><dd>Roblox</dd></div>
+<div><dt>Released on</dt><dd>Roblox Creator Store</dd></div>
+</dl>
+</div>
+<figure class="AsyncFigure Up">
+<div class="Matte"><div class="Media Reveal"><picture><source media="(max-width:760px)" srcset="Assets/AsyncSquare-800.webp" type="image/webp" width="800" height="800"><source srcset="Assets/AsyncCover-1200.webp 1200w, Assets/AsyncCover-1920.webp 1920w" sizes="(max-width:1100px) 92vw, 720px" type="image/webp"><img src="Assets/AsyncCover-1200.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="Async, a Parallel Luau worker pool. Eight numbered inputs flow through four workers, W1 to W4, and return as results in their original order."></picture></div></div>
+</figure>
+</div>
+</article>
+
+<article class="Code" aria-labelledby="CodeTitle">
+<div class="Grid CodeGrid">
+<div class="CodeMain">
+<span class="Index Up">05</span>
+<div class="CodeName Up"><img src="Assets/CodeIcon.png" width="150" height="150" loading="lazy" decoding="async" alt="Code plugin icon"><h3 id="CodeTitle">Code</h3></div>
+<p class="Lede Up">A Luau script editor that runs inside Studio. <b>It opens your place's own scripts, type checks them with Luau's real type checker as you type and formats them with StyLua</b>, without a second app or a sync server.</p>
+<a class="Button Up" href="https://devforum.roblox.com/t/code-a-luau-editor-for-studio-and-your-game-with-live-type-checking-and-stylua/5010603/1" target="_blank" rel="noopener">View on DevForum<svg class="Arrow" aria-hidden="true"><use href="#ArrowIcon"/></svg></a>
+</div>
+<dl class="Meta CodeSide Up">
+<div><dt>Role</dt><dd>Programming and UI design</dd></div>
+<div><dt>Type</dt><dd>Studio plugin</dd></div>
+<div><dt>Version</dt><dd>1.3.1</dd></div>
+<div><dt>Price</dt><dd>Free on the Creator Store</dd></div>
+<div><dt>Released on</dt><dd>Roblox DevForum</dd></div>
+</dl>
+</div>
+</article>
 </div>
 
 <article class="Oss" id="OpenSource" aria-labelledby="OssTitle">
 <div class="Wrap">
 <div class="Grid OssInner">
 <div class="OssMain">
-<p class="OssTop Up"><span class="Index">04</span><span>Open source</span></p>
+<p class="OssTop Up"><span class="Index">06</span><span>Open source</span></p>
 <h3 id="OssTitle" data-split>LuauChart</h3>
 <p class="Lede Up">Graph and chart rendering for Luau, released free for anyone building Roblox interfaces.</p>
 <a class="Button Up" href="https://devforum.roblox.com/t/luauchart-graph-chart-renderer/4864869" target="_blank" rel="noopener">View on DevForum<svg class="Arrow" aria-hidden="true"><use href="#ArrowIcon"/></svg></a>
