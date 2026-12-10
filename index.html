@@ -110,8 +110,9 @@ a:hover .Arrow{transform:translate(3px,-3px)}
 .Hero{padding-top:clamp(112px,15vh,160px)}
 .HeroMeta{display:flex;justify-content:space-between;align-items:baseline;gap:24px;font-size:var(--TSmall);color:var(--Muted)}
 .HeroMeta b{font-weight:500;color:var(--Text);margin-right:14px}
-.Verified{display:inline-flex;align-items:center;gap:6px;margin-left:16px;color:var(--Text)}
-.Verified svg{width:15px;height:15px;color:var(--Accent);flex-shrink:0}
+.Name{display:inline-flex;align-items:center;gap:8px;margin-right:14px}
+.Name b{margin-right:0!important}
+.Verified{width:20px;height:20px;flex-shrink:0;transform:translateY(-1px)}
 .Avail{display:inline-flex;align-items:center;gap:10px}
 .Avail i{width:6px;height:6px;border-radius:50%;background:#4ED18C}
 .Hero h1{margin-top:clamp(24px,3.4vw,44px);font-size:var(--THero);line-height:.93;letter-spacing:-.058em;margin-left:-.04em}
@@ -296,7 +297,7 @@ a:hover .Arrow{transform:translate(3px,-3px)}
 .HeaderInner{grid-template-columns:1fr auto;height:64px}
 .HeroMeta{flex-direction:column;gap:4px}
 .HeroMeta p:first-child span{display:block}
-.HeroMeta p:first-child .Verified{display:inline-flex;margin:6px 0 0}
+.HeroMeta p:first-child .Name{display:flex}
 .Hero h1{font-size:clamp(2.6rem,12.4vw,4.5rem)}
 .HeroText{flex-direction:column;align-items:flex-start}
 .MetaRow{grid-template-columns:1fr}
@@ -364,7 +365,7 @@ html{scroll-behavior:auto}
 <section class="Hero" aria-labelledby="HeroTitle">
 <div class="Wrap">
 <div class="HeroMeta Enter">
-<p><b>Paradox</b><span>Full-stack Roblox programmer and UI designer</span><span class="Verified"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M8 .8l1.9 1.4 2.3-.1.7 2.2 1.9 1.3-.7 2.2.7 2.2-1.9 1.3-.7 2.2-2.3-.1L8 15.2l-1.9-1.4-2.3.1-.7-2.2-1.9-1.3.7-2.2-.7-2.2 1.9-1.3.7-2.2 2.3.1z" fill="currentColor"/><path d="M5.2 8.2l1.9 1.9 3.8-3.9" fill="none" stroke="#0A0B0D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Verified on Roblox</span></p>
+<p><span class="Name"><b>Paradox</b><svg class="Verified" role="img" aria-label="Verified on Roblox" viewBox="0 0 320 320"><title>Verified on Roblox</title><path d="M65 0L320 65L255 320L0 255Z" fill="#0B6CFF"/><path d="M98 160L133 194L221 108" fill="none" stroke="#fff" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Full-stack Roblox programmer and UI designer</span></p>
 <p class="Avail"><i aria-hidden="true"></i>Available for selected commissions</p>
 </div>
 <h1 id="HeroTitle"><span class="Mask"><span>Clean systems.</span></span><span class="Mask"><span class="Dim">Sharp interfaces.</span></span></h1>
