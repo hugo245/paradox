@@ -56,8 +56,8 @@ a:hover .Arrow{transform:translate(3px,-3px)}
 .Line::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .55s var(--Ease)}
 .Line:hover::after{transform:scaleX(1);transform-origin:left}
 .Index{display:block;font-size:15px;font-weight:500;color:var(--Accent);font-variant-numeric:tabular-nums}
-[data-split] .W{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
-[data-split] .W>span{display:inline-block;transform:translateY(108%);transition:transform 1s var(--Ease)}
+[data-split] .W{display:inline-block;vertical-align:top;padding:0 .04em .24em;margin:0 -.04em -.24em;clip-path:inset(-.4em -.4em 0 -.4em)}
+[data-split] .W>span{display:inline-block;transform:translateY(130%);transition:transform 1s var(--Ease)}
 [data-split].In .W>span{transform:none}
 .Stagger>*{opacity:0;transform:translateY(16px);transition:opacity .8s var(--Ease),transform .8s var(--Ease)}
 .Stagger.In>*{opacity:1;transform:none}
@@ -115,7 +115,7 @@ figure.Up{transform:translateY(40px) scale(.97);transform-origin:50% 100%;transi
 .Verified{width:20px;height:20px;flex-shrink:0;transform:translateY(-1px)}
 .Avail{display:inline-flex;align-items:center;gap:10px}
 .Avail i{width:6px;height:6px;border-radius:50%;background:#4ED18C}
-.Hero h1{margin-top:clamp(24px,3.4vw,44px);font-size:var(--THero);line-height:.93;letter-spacing:-.058em;margin-left:-.04em}
+.Hero h1{margin-top:clamp(24px,3.4vw,44px);font-size:var(--THero);line-height:1;letter-spacing:-.048em;margin-left:-.03em}
 .Hero h1 .Dim{color:var(--Muted)}
 .HeroBody{margin-top:clamp(40px,4.4vw,64px);align-items:start}
 .HeroText{grid-column:1/5;display:flex;flex-direction:column;align-items:flex-start;gap:28px;padding-top:clamp(8px,1.4vw,20px)}
@@ -123,8 +123,8 @@ figure.Up{transform:translateY(40px) scale(.97);transform-origin:50% 100%;transi
 .HeroFigure{grid-column:6/13;justify-self:end;width:100%;max-width:780px}
 .HeroFigure figcaption{margin-top:12px;font-size:13px;color:var(--Faint);text-align:right}
 .HeroFigure figcaption b{font-weight:500;color:var(--Muted);margin-right:8px}
-.Mask{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
-.Mask>span{display:block;transform:translateY(105%);transition:transform 1.1s var(--Ease)}
+.Mask{display:block;padding:0 .06em .24em;margin:0 -.06em -.24em;clip-path:inset(-.4em -.4em 0 -.4em)}
+.Mask>span{display:block;transform:translateY(130%);transition:transform 1.1s var(--Ease)}
 .Ready .Mask>span{transform:none}
 .Ready .Mask+.Mask>span{transition-delay:.08s}
 .Enter{opacity:0;transform:translateY(14px);transition:opacity .9s var(--Ease),transform .9s var(--Ease)}
@@ -133,10 +133,10 @@ figure.Up{transform:translateY(40px) scale(.97);transform-origin:50% 100%;transi
 
 .Work{padding-top:var(--Section)}
 .WorkIntro{align-items:end;padding-bottom:clamp(72px,8vw,120px);border-bottom:1px solid var(--Line)}
-.WorkIntro h2{grid-column:1/8;font-size:var(--TDisplay);line-height:.95;letter-spacing:-.055em}
+.WorkIntro h2{grid-column:1/8;font-size:var(--TDisplay);line-height:1.02;letter-spacing:-.045em}
 .WorkIntro p{grid-column:9/13;color:var(--Muted)}
 .Project{padding-top:clamp(88px,9vw,136px)}
-.Project h3,.InkMain h3,.OssMain h3,.AsyncText h3{font-size:var(--TDisplay);line-height:.95;letter-spacing:-.055em}
+.Project h3,.InkMain h3,.OssMain h3,.AsyncText h3{font-size:var(--TDisplay);line-height:1.02;letter-spacing:-.045em}
 .Meta{display:grid;font-size:15px}
 .Meta div{display:grid;grid-template-columns:88px 1fr;gap:16px;padding:13px 0;border-top:1px solid var(--Line)}
 .Meta dt{color:var(--Faint)}
@@ -172,7 +172,7 @@ figure.Up{transform:translateY(40px) scale(.97);transform-origin:50% 100%;transi
 .CodeMain{grid-column:1/7;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
 .CodeName{display:flex;align-items:center;gap:clamp(16px,1.8vw,24px)}
 .CodeName img{width:clamp(56px,5vw,72px);height:auto;border-radius:16px;box-shadow:0 0 0 1px var(--Line)}
-.CodeName h3{font-size:var(--TDisplay);line-height:.95;letter-spacing:-.055em}
+.CodeName h3{font-size:var(--TDisplay);line-height:1.02;letter-spacing:-.045em}
 .CodeMain .Button{margin-top:12px}
 .CodeSide{grid-column:8/13}
 .Ink{margin-top:clamp(88px,9vw,136px);padding-top:clamp(48px,5vw,72px);border-top:1px solid var(--Line)}
@@ -203,19 +203,19 @@ figure.Up{transform:translateY(40px) scale(.97);transform-origin:50% 100%;transi
 
 .Experience{padding-top:var(--Section)}
 .ExpHead{align-items:end;margin-bottom:clamp(40px,5vw,64px)}
-.ExpHead h2{grid-column:1/8;font-size:var(--TTitle);line-height:.95;letter-spacing:-.05em}
+.ExpHead h2{grid-column:1/8;font-size:var(--TTitle);line-height:1.02;letter-spacing:-.042em}
 .ExpHead p{grid-column:9/13;color:var(--Muted)}
 .Rows{border-top:1px solid var(--Line2)}
 .Rows a{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,2fr) 24px;gap:var(--Gap);align-items:baseline;padding:clamp(24px,2.4vw,32px) 0;border-bottom:1px solid var(--Line2);isolation:isolate}
 .Rows a::before{content:"";position:absolute;inset:0 calc(var(--Pad) * -.5);background:var(--Surface);transform:scaleY(0);transform-origin:bottom;transition:transform .55s var(--Ease);z-index:-1;border-radius:4px}
 .Rows a:hover::before{transform:scaleY(1)}
-.RowName{font-size:clamp(1.75rem,3vw,2.75rem);font-weight:500;letter-spacing:-.05em;line-height:1;transition:transform .6s var(--Ease)}
+.RowName{font-size:clamp(1.75rem,3vw,2.75rem);font-weight:500;letter-spacing:-.04em;line-height:1.05;transition:transform .6s var(--Ease)}
 .Rows a:hover .RowName{transform:translateX(10px)}
 .RowKind{font-size:var(--TSmall);color:var(--Muted)}
 .Rows .Arrow{justify-self:end;color:var(--Muted)}
 
 .Craft{padding-top:var(--Section)}
-.Craft h2{font-size:var(--TTitle);line-height:.95;letter-spacing:-.05em;max-width:22ch}
+.Craft h2{font-size:var(--TTitle);line-height:1.04;letter-spacing:-.042em;max-width:22ch}
 .Craft h2 .Dim{color:var(--Muted)}
 .Sides{display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(32px,5vw,80px);max-width:960px;margin:clamp(56px,6vw,96px) auto 0}
 .Side{display:flex;flex-direction:column}
@@ -235,7 +235,7 @@ figure.Up{transform:translateY(40px) scale(.97);transform-origin:50% 100%;transi
 .PrincipleList{grid-column:6/13}
 .PrincipleList li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--Gap);align-items:baseline;padding:clamp(22px,2.4vw,32px) 0;border-top:1px solid var(--Line)}
 .PrincipleList li:last-child{border-bottom:1px solid var(--Line)}
-.PrincipleList h3{font-size:clamp(1.625rem,2.6vw,2.5rem);letter-spacing:-.05em;line-height:1;font-weight:500}
+.PrincipleList h3{font-size:clamp(1.625rem,2.6vw,2.5rem);letter-spacing:-.04em;line-height:1.05;font-weight:500}
 .PrincipleList p{color:var(--Muted)}
 
 .About{padding-top:var(--Section)}
@@ -246,9 +246,9 @@ figure.Up{transform:translateY(40px) scale(.97);transform-origin:50% 100%;transi
 .AboutFoot b{display:block;font-weight:500;color:var(--Text);margin-bottom:6px}
 
 .Contact{padding-top:var(--Section)}
-.Contact h2{font-size:clamp(2.75rem,min(7.6vw,12.5vh),7.75rem);line-height:.92;letter-spacing:-.062em;max-width:16ch}
+.Contact h2{font-size:clamp(2.75rem,min(7.4vw,12vh),7.5rem);line-height:1;letter-spacing:-.05em;max-width:16ch}
 .Contact h2 .Dim{display:block;color:var(--Muted)}
-.Mail{display:inline-flex;align-items:center;gap:.35em;margin-top:clamp(40px,5vw,72px);font-size:clamp(1.5rem,3.4vw,3.25rem);font-weight:500;letter-spacing:-.05em;line-height:1.1;position:relative;overflow-wrap:anywhere}
+.Mail{display:inline-flex;align-items:center;gap:.35em;margin-top:clamp(40px,5vw,72px);font-size:clamp(1.5rem,3.4vw,3.25rem);font-weight:500;letter-spacing:-.04em;line-height:1.15;position:relative;overflow-wrap:anywhere}
 .Mail .Arrow{width:.5em;height:.5em;color:var(--Accent)}
 .Mail::after{content:"";position:absolute;left:0;right:0;bottom:-.14em;height:2px;background:var(--Line2)}
 .Mail::before{content:"";position:absolute;left:0;right:0;bottom:-.14em;height:2px;background:var(--Text);transform:scaleX(0);transform-origin:left;transition:transform .8s var(--Ease);z-index:1}
@@ -298,7 +298,7 @@ figure.Up{transform:translateY(40px) scale(.97);transform-origin:50% 100%;transi
 .HeroMeta{flex-direction:column;gap:4px}
 .HeroMeta p:first-child span{display:block}
 .HeroMeta p:first-child .Name{display:flex}
-.Hero h1{font-size:clamp(2.6rem,12.4vw,4.5rem)}
+.Hero h1{font-size:clamp(2.3rem,10.4vw,4.5rem)}
 .HeroText{flex-direction:column;align-items:flex-start}
 .MetaRow{grid-template-columns:1fr}
 .VitText{display:flex}
